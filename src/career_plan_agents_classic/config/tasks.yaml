@@ -1,37 +1,37 @@
 analyze_profile_task:
   description: >
-    Analyze the learner profile: {learner_profile}.
-    The target career is {target_career}.
-    Identify strengths, weaknesses, and important career readiness issues.
+    วิเคราะห์โปรไฟล์ผู้เรียน: {learner_profile}
+    อาชีพเป้าหมายคือ {target_career}
+    ระบุจุดแข็ง จุดอ่อน และประเด็นความพร้อมทางอาชีพที่สำคัญ
   expected_output: >
-    A structured summary of the learner profile, strengths, weaknesses,
-    and career readiness issues. The output MUST be entirely in Thai language.
+    สรุปข้อมูลโปรไฟล์ผู้เรียนในรูปแบบมีโครงสร้าง โดยรวมจุดแข็ง จุดอ่อน
+    และประเด็นความพร้อมทางอาชีพ ผลลัพธ์ต้องเป็นภาษาไทยทั้งหมด
   agent: career_profile_analyst
 
 analyze_gap_task:
   description: >
-    Compare the learner's current self-assessment: {self_assessment}
-    with the required qualifications: {required_qualifications}.
-    Identify competency gaps and priority areas.
+    เปรียบเทียบการประเมินตนเองปัจจุบันของผู้เรียน: {self_assessment}
+    กับคุณสมบัติที่จำเป็น: {required_qualifications}
+    ระบุช่องว่างสมรรถนะและพื้นที่ที่ต้องพัฒนาความสำคัญมากที่สุด
   expected_output: >
-    A gap analysis table showing required qualifications, current level,
-    target level, gap level, and priority. The output MUST be entirely in Thai language.
+    ตารางวิเคราะห์ช่องว่างที่แสดงคุณสมบัติที่จำเป็น ระดับปัจจุบัน
+    ระดับเป้าหมาย ระดับช่องว่าง และลำดับความสำคัญ ผลลัพธ์ต้องเป็นภาษาไทยทั้งหมด
   agent: qualification_gap_analyst
 
 create_development_plan_task:
   description: >
-    Create an individual career development plan for {target_career}
-    based on the learner profile, competency gaps, and development priorities.
+    สร้างแผนพัฒนาทางอาชีพส่วนบุคคลสำหรับ {target_career}
+    โดยอิงจากโปรไฟล์ผู้เรียน ช่องว่างสมรรถนะ และลำดับความสำคัญในการพัฒนา
   expected_output: >
-    A practical development plan with development goals, activities,
-    learning channels, timeline, evidence, and expected outcomes. The output MUST be entirely in Thai language.
+    แผนพัฒนาที่เป็นรูปธรรมพร้อมเป้าหมายการพัฒนา กิจกรรม
+    ช่องทางการเรียนรู้ กรอบเวลา หลักฐาน และผลลัพธ์ที่คาดหวัง ผลลัพธ์ต้องเป็นภาษาไทยทั้งหมด
   agent: development_plan_designer
 
 write_final_report_task:
   description: >
-    Write a final report summarizing the career analysis, qualification gap analysis,
-    self-assessment suggestions, and individual development plan.
+    เขียนรายงานสุดท้ายสรุปผลการวิเคราะห์อาชีพ การวิเคราะห์ช่องว่างคุณสมบัติ
+    ข้อเสนอแนะจากการประเมินตนเอง และแผนพัฒนาส่วนบุคคล
   expected_output: >
-    A complete report with sections: learner profile, target career,
-    required qualifications, gap analysis, development plan, and recommendations. The final report MUST be entirely in Thai language.
+    รายงานฉบับสมบูรณ์ที่มีหัวข้อหลัก ได้แก่ โปรไฟล์ผู้เรียน อาชีพเป้าหมาย
+    คุณสมบัติที่จำเป็น การวิเคราะห์ช่องว่าง แผนพัฒนาการเรียนรู้ และคำแนะนำ สุดท้ายรายงานต้องเป็นภาษาไทยทั้งหมด
   agent: self_assessment_coach
